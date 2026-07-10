@@ -3,6 +3,29 @@
   margin: 0;
   padding: 0;
 }
+
+/* common style */
+p{
+  color:#575757;
+}
+
+body {
+  background: #ffffff;
+  font-family: 'Plus Jakarta Sans', 'Open Sans', sans-serif;
+}
+
+.section-heading{
+  font-size: 48px;
+}
+
+.black{
+  color:#000000
+}
+
+.white{
+  color:#ffffff;
+}
+
 /* Navigation Bar style starts Here */
 .nav-bar-parent{
   display: flex;
@@ -83,7 +106,7 @@
 }
 .speakers-title-texts{
   text-align: left;
-  padding: 4px 0px 0px 20px;
+  padding: 4px 0px 10px 20px;
 }
 .speaker{
   border: 1px solid #e5e7eb;
@@ -96,3 +119,62 @@
 .speaker-topic{
   color:#1d4ed8;
 }
+
+/* card section start here */
+.secure-spot-parent{
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 80px;
+
+}
+.secure-spot-texts{
+  text-align: center;
+  padding: 0px 0px 50px 0px;
+}
+.secure-spot-texts p{
+  margin-top: 8px;
+}
+.card-parent{
+  display: flex;
+  margin: 0 auto;
+  justify-content: space-around;
+  gap:30px;
+}
+.card{
+  width: 400px;
+  height: auto;
+  border: 2px solid #e5e7eb;
+  border-radius: 13px;
+   text-align: left;
+   padding: 20px;
+}
+.card ul{
+  list-style: none;
+}
+
+.card ul li{
+  padding: 3px;
+}
+.card button {
+  padding: 10px 80px;
+  margin: 20px auto;
+  background: none;
+  border:2px solid #1d4ed8;
+  width: 100%;
+  border-radius: 15px;
+}
+.price{
+  font-size: 36px;
+  font-weight: 800;
+}
+.hr-line{
+  margin:8px 0px;
+}
+.card-mid{
+  background: #0d1b2a;
+  color: white;
+}
+.card-mid button {
+ background: #1d4ed8;
+}
+
