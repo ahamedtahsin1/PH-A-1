@@ -41,6 +41,8 @@
   text-align: center;
   min-height: 750px;
   padding: 200px 80px 100px;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 .hero-text h1{
   color: #fff;
@@ -55,4 +57,42 @@
 }
 .hero-button{
    margin-top: 250px;
+}
+
+/* Speaker section starts here */
+.meet-the-speakers{
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0px 0px;
+ text-align: center;
+}
+.speaker-sec-parent{
+  padding: 50px;
+  margin-bottom: 30px;
+}
+.section-main-txt{
+  font-weight: 800;
+  font-size: 24px;
+  margin: 60px 0px 40px 0px;
+}
+.speakers-parent{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  background: 2px solid black;
+}
+.speakers-title-texts{
+  text-align: left;
+  padding: 4px 0px 0px 20px;
+}
+.speaker{
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.speaker div img{
+  width: 100%;
+}
+.speaker-topic{
+  color:#1d4ed8;
 }
