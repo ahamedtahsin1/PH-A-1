@@ -42,6 +42,10 @@ body {
   gap: 20px;
   color: #575757;
 }
+.menu-items li a{
+  text-decoration: none;
+  color: #575757;
+}
 /* Common button Style */
 .common-button{
   padding: 15px 30px;
@@ -105,7 +109,6 @@ body {
   display: grid;
   grid-template-columns: repeat(2,1fr);
   gap: 20px;
-  background: 2px solid black;
 }
 .speakers-title-texts{
   text-align: left;
@@ -154,13 +157,21 @@ body {
 .card ul{
   list-style: none;
 }
-
 .card ul li{
   padding: 3px;
 }
+.card ul li::before {
+  content: "";
+  display: inline-block;
+  width: 6px;         
+  height: 6px;        
+  background-color: #1d4ed8;
+  border-radius: 50%; 
+  margin-right: 12px;
+}
 .card button {
   padding: 10px 80px;
-  margin: 20px auto;
+  margin: 20px 0px;
   background: none;
   border:2px solid #1d4ed8;
   width: 100%;
@@ -219,12 +230,14 @@ body {
 .faq-item p {
   color: #64748b;
   font-size: 15px;
-  line-height: 8px;
+  line-height: 1.5;
 }
 
 /* Footer section starts here */
 .footer-section{
   background: #0f172a;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 .footer-left-side{
   display: flex;
@@ -232,6 +245,9 @@ body {
 }
 .footer-logo{
   padding: 20px;
+}
+.devconf-2026{
+  color: #1d4ed8;
 }
 .footer-para{
   max-width: 200px;
@@ -252,12 +268,24 @@ body {
   justify-content: space-between;
 }
 
-.links ul li{
+.links ul li {
   list-style: none;
   color: #fff;
   padding-bottom: 8px;
   text-align: left;
-  margin: 10px;
+  margin: 10px 10px 5px 0px;
+}
+.links ul li a{
+  color: #ffffff;
+  text-decoration: none;
+}
+.links ul div a{
+  margin-right: 10px;
+}
+.links-para{
+  margin-top: 10px;
+  padding: 10px;
+  color: #e5e7eb;
 }
 .footer-bottom{
   display: flex;
